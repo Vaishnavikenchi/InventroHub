@@ -1,7 +1,7 @@
 # 📦 InventroHub
 
 **InventroHub** is a modern and easy-to-use **Inventory Management System** designed to help manage products and track inventory efficiently.  
-It is built using **HTML, CSS, JavaScript**, and powered by the **Appwrite Database** for secure and scalable data management.
+It is built using **HTML, CSS & JavaScript**, and powered by the **Appwrite Database** for secure and scalable data management.
 
 ---
 
